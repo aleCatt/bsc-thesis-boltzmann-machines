@@ -1,0 +1,20 @@
+# python
+__pycache__/
+.pytest_cache/
+*.egg-info/
+
+# downloaded data and experiment outputs
+code/data/
+code/cache/
+
+# latex build artifacts
+presentation/template/build/
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.snm
+*.synctex.gz
+*.toc

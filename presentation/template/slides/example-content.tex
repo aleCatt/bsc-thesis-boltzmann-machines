@@ -1,0 +1,58 @@
+% ---------- two-column frame: text + figure ----------
+\begin{frame}{A two-column content frame}
+  \begin{columns}[T]
+    \begin{column}{0.54\textwidth}
+      A short lead-in sentence introducing the \textbf{main idea}:
+      \begin{itemize}\small
+        \item first point, with inline math $E = mc^2$;
+        \item second point, with a \warn{highlighted caveat};
+        \item third point.
+      \end{itemize}
+      \[
+        \mathcal L = D_{\mathrm{KL}}(q \,\|\, p)
+        = \sum_s q(s) \log \frac{q(s)}{p(s)}
+      \]
+    \end{column}
+    \begin{column}{0.44\textwidth}
+      \centering
+      \figplaceholder{\linewidth}{9em}
+      \vspace{0.3em}
+
+      {\footnotesize A one-line caption for the figure.}
+    \end{column}
+  \end{columns}
+  \note{Speaker notes for this frame.}
+\end{frame}
+
+% ---------- overlay frame: bullets revealed step by step ----------
+\begin{frame}{An overlay frame}
+  Items appear one per click; the figure is visible from the start:
+  \begin{itemize}
+    \item<1-> first step of the argument;
+    \item<2-> second step;
+    \item<3-> \alert{conclusion}.
+  \end{itemize}
+  \vspace{0.5em}
+  \centering
+  \figplaceholder{0.6\linewidth}{6em}
+  \note{Keep one idea per overlay step.}
+\end{frame}
+
+% ---------- results table frame ----------
+\begin{frame}{A results table}
+  \centering
+  \begin{tabular}{lccc}
+    \toprule
+    Method & Metric A & Metric B & Metric C \\
+    \midrule
+    Baseline   & 0.72 & 1.30 & 45\% \\
+    Variant 1  & 0.81 & 1.10 & 52\% \\
+    Variant 2  & \textbf{0.93} & \textbf{0.85} & \textbf{61\%} \\
+    \bottomrule
+  \end{tabular}
+  \vspace{1em}
+
+  Bold the winning entries; keep the table small enough to read from
+  the back of the room.
+  \note{Speaker notes for the results.}
+\end{frame}

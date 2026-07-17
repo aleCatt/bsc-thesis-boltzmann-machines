@@ -1,0 +1,27 @@
+% main.tex --- thesis defence presentation
+% Build:  latexmk -pdf main.tex   (or run pdflatex twice)
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\input{preamble}
+
+\begin{document}
+
+\input{slides/front}
+
+% Each \talksection advances the progress strip in the frame titles
+% and inserts a full-color divider frame. Keep the names in sync with
+% \stripsections in preamble.tex.
+\talksection{First Topic}
+\input{slides/example-content}
+
+\talksection{Second Topic}
+
+\talksection{Results}
+
+\talksection{Conclusions}
+
+% Backup slides: not counted in the main frame total
+\appendix
+\input{slides/backup}
+
+\end{document}
