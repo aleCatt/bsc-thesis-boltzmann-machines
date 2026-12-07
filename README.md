@@ -59,10 +59,6 @@ On synthetic Rademacher patterns all four reach 100%. The empirical retrieval/sp
 
 One implementation of each algorithm, one architecture, one training schedule and one negative-phase sweep budget; most phase-diagram cells are a single run, so there are no error bars. The thesis states these limits in Chapter 5.
 
-## Citation
-
-> A. Cattaneo, *Training Algorithms for Boltzmann Machines*, Bachelor's thesis, Sapienza University of Rome, 2026 (advisor: E. Agliari).
-
 ## License
 
 - Code and presentation template: [MIT](LICENSE).
